@@ -1,11 +1,11 @@
 #------------------------------------------------
 # © 2026 Remus Rigo
-#    v1.1.20261001
+#    v1.1.20261130
 #------------------------------------------------
 
 # My ignored files
-~Backup~
-~ToDo~
+.backup
+.ToDo
 [Ss]ync.*
 [Uu]pload.*
 *.bak
@@ -44,6 +44,7 @@ __recovery
 
 # Visual Studio
 .vs
+*.user
 
 # Windows
 [Dd]esktop.ini

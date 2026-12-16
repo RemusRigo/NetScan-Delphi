@@ -1,5 +1,5 @@
 # NetScan
-NetScan: an IP/network scanner utility
+NetScan: A network scanner utility
 
 
 
